@@ -2,16 +2,6 @@
   "username": "Nithinam16",
   "days": [
     {
-      "date": "2025-12-08",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-09",
-      "count": 0,
-      "level": 0
-    },
-    {
       "date": "2025-12-10",
       "count": 0,
       "level": 0
@@ -1853,6 +1843,16 @@
     },
     {
       "date": "2026-12-13",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-14",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-15",
       "count": 0,
       "level": 0
     }
